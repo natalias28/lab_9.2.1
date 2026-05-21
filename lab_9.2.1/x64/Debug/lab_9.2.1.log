@@ -1,0 +1,14 @@
+﻿  lab_9.2.1.cpp
+C:\Users\Natalia\Desktop\АП\lab_9.2.1\lab_9.2.1.cpp(7,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+C:\Users\Natalia\Desktop\АП\lab_9.2.1\lab_9.2.1.cpp(19,9): warning C4552: '/': result of expression not used
+C:\Users\Natalia\Desktop\АП\lab_9.2.1\lab_9.2.1.cpp(21,9): warning C4552: '/': result of expression not used
+C:\Users\Natalia\Desktop\АП\lab_9.2.1\lab_9.2.1.cpp(23,9): warning C4552: '/': result of expression not used
+C:\Users\Natalia\Desktop\АП\lab_9.2.1\lab_9.2.1.cpp(27,13): warning C4552: '/': result of expression not used
+C:\Users\Natalia\Desktop\АП\lab_9.2.1\lab_9.2.1.cpp(29,13): warning C4552: '/': result of expression not used
+C:\Users\Natalia\Desktop\АП\lab_9.2.1\lab_9.2.1.cpp(31,13): warning C4552: '/': result of expression not used
+C:\Users\Natalia\Desktop\АП\lab_9.2.1\lab_9.2.1.cpp(36,27): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\Natalia\Desktop\АП\lab_9.2.1\lab_9.2.1.cpp(38,13): warning C4552: '/': result of expression not used
+C:\Users\Natalia\Desktop\АП\lab_9.2.1\lab_9.2.1.cpp(12,11): warning C4101: 'rad': unreferenced local variable
+C:\Users\Natalia\Desktop\АП\lab_9.2.1\lab_9.2.1.cpp(12,16): warning C4101: 's': unreferenced local variable
+C:\Users\Natalia\Desktop\АП\lab_9.2.1\lab_9.2.1.cpp(10,37): warning C4101: 'x_plus_y': unreferenced local variable
+  lab_9.2.1.vcxproj -> C:\Users\Natalia\Desktop\АП\lab_9.2.1\x64\Debug\lab_9.2.1.exe
